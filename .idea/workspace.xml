@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d695ffe6-af3c-4b73-800c-44b6efd28574" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/mainproject.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/db/models/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/cart/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/cart/admin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/cart/apps.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/cart/context_processors.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/cart/forms.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/cart/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/cart/tests.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/cart/urls.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/cart/views.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/db.sqlite3" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/ecommerce/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/ecommerce/asgi.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/ecommerce/settings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/ecommerce/urls.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/ecommerce/wsgi.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/manage.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/media/categories/Groceries.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/media/categories/crockery.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/media/categories/iphone.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/media/products/Carrot.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/media/products/Samsungs--Tri-Fold-Smartphone.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/media/products/amorarc_-Dinnerware_set.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/media/products/goodlifemilk.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/media/products/guava.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/media/products/guavaa.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/media/products/iphone_17pro.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/media/products/luxury-porcelain-crCockery-set-traditional.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/media/products/milk.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/media/products/samsung-galaxy-s23-ultra-.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/media/products/steel_copper_dinner_set.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/media/products/white_Wine_Glasses.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/search/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/search/admin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/search/apps.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/search/migrations/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/search/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/search/tests.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/search/urls.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/search/views.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/shop/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/shop/admin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/shop/apps.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/shop/context_processors.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/shop/decorators.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/shop/forms.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/shop/migrations/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/shop/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/shop/tests.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/shop/urls.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/shop/views.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/css/all.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/css/animate.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/css/baguetteBox.min.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/css/bootsnav.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/css/bootstrap-select.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/css/bootstrap.min.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/css/carousel-ticker.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/css/code_animate.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/css/custom.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/css/jquery-ui.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/css/owl.carousel.min.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/css/responsive.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/css/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/css/superslides.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/about-img.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/add-img-01.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/add-img-02.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/all-bg-title.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/apple-touch-icon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/banner-01.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/banner-02.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/banner-03.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/big-img-01.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/big-img-02.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/big-img-03.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/blog-img-01.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/blog-img-02.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/blog-img.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/categories_img_01.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/categories_img_02.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/categories_img_03.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/contact-bg.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/favicon.ico" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/gallery-img-01.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/gallery-img-02.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/gallery-img-03.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/gallery-img-04.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/gallery-img-05.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/gallery-img-06.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/gallery-img-07.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/gallery-img-08.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/gallery-img-09.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/gallery-img-10.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/gallery-img-11.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/gallery-img-12.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/img-1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/img-2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/img-3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/img-pro-01.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/img-pro-02.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/img-pro-03.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/img-pro-04.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/ins-bg.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/instagram-img-01.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/instagram-img-02.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/instagram-img-03.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/instagram-img-04.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/instagram-img-05.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/instagram-img-06.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/instagram-img-07.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/instagram-img-08.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/instagram-img-09.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/logo.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/payment-icon/1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/payment-icon/2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/payment-icon/3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/payment-icon/4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/payment-icon/5.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/payment-icon/6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/payment-icon/7.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/smp-img-01.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/smp-img-02.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/images/smp-img-03.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/js/baguetteBox.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/js/bootsnav.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/js/bootstrap-select.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/js/bootstrap.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/js/contact-form-script.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/js/custom.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/js/form-validator.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/js/images-loded.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/js/inewsticker.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/js/isotope.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/js/jquery-3.2.1.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/js/jquery-ui.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/js/jquery.nicescroll.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/js/jquery.superslides.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/js/owl.carousel.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/js/popper.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/php/form-process.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/webfonts/fa-brands-400.eot" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/webfonts/fa-brands-400.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/webfonts/fa-brands-400.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/webfonts/fa-brands-400.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/webfonts/fa-brands-400.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/webfonts/fa-regular-400.eot" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/webfonts/fa-regular-400.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/webfonts/fa-regular-400.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/webfonts/fa-regular-400.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/webfonts/fa-regular-400.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/webfonts/fa-solid-900.eot" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/webfonts/fa-solid-900.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/webfonts/fa-solid-900.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/webfonts/fa-solid-900.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/static/webfonts/fa-solid-900.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/templates/Search.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/templates/addcategories.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/templates/addproducts.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/templates/addstock.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/templates/base.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/templates/cart.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/templates/categories.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/templates/checkout.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/templates/login.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/templates/ordersummary.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/templates/payment.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/templates/paymentsuccess.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/templates/productdetail.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/templates/products.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecommerce/templates/register.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="38y8pMmjwrg6ShKBSI5NYbk71xy" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/HP/Pythonprograms/Djangoworks/mainproject/ecommerce/cart&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\HP\Pythonprograms\Djangoworks\mainproject\ecommerce\cart" />
+      <recent name="C:\Users\HP\Pythonprograms\Djangoworks\mainproject\ecommerce\search" />
+      <recent name="C:\Users\HP\Pythonprograms\Djangoworks\mainproject\ecommerce\shop" />
+      <recent name="C:\Users\HP\Pythonprograms\Djangoworks\mainproject" />
+      <recent name="C:\Users\HP\Pythonprograms\Djangoworks\mainproject\ecommerce\static" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-975db3bf15a3-31b6be0877a2-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-241.18034.82" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="d695ffe6-af3c-4b73-800c-44b6efd28574" name="Changes" comment="" />
+      <created>1769760631397</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1769760631397</updated>
+    </task>
+    <servers />
+  </component>
+</project>
